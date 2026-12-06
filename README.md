@@ -1,4 +1,6 @@
-# UnblockNeteaseMusic Windows GUI
+﻿# UnblockNeteaseMusic Windows GUI
+
+![控制台界面预览](assets/gui-screenshot.png)
 
 一个轻量的 Windows 图形启动器，用于配置和控制 [UnblockNeteaseMusic/server](https://github.com/UnblockNeteaseMusic/server)。
 
